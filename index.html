@@ -1,0 +1,405 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+  <title>AutoTech Integral | Taller Mecánico Profesional · Buenos Aires</title>
+  <meta name="description" content="Taller mecánico integral en Buenos Aires. Service, diagnóstico computarizado, frenos, suspensión, cajas automáticas e inyección electrónica. Presupuesto claro, sin sorpresas." />
+  <meta name="keywords" content="taller mecánico integral, mecánica de autos, service automotor, diagnóstico computarizado, frenos y suspensión, cajas automáticas, inyección electrónica" />
+  <meta name="robots" content="index, follow" />
+
+  <meta property="og:title" content="AutoTech Integral | Taller Mecánico Profesional" />
+  <meta property="og:description" content="Mecánica integral para que tu auto vuelva a rendir como debe. Diagnóstico preciso, presupuesto claro, todas las marcas." />
+  <meta property="og:type" content="website" />
+  <meta property="og:locale" content="es_AR" />
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@300;400;500;700;900&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css" />
+
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "AutoRepair",
+    "name": "AutoTech Integral",
+    "description": "Taller mecánico integral en Buenos Aires. Diagnóstico computarizado, service, frenos, suspensión, cajas automáticas e inyección electrónica.",
+    "telephone": "+5491155550000",
+    "email": "info@autotechintegral.com.ar",
+    "address": {
+      "@type": "PostalAddress",
+      "streetAddress": "Av. Rivadavia 4520",
+      "addressLocality": "Buenos Aires",
+      "addressRegion": "CABA",
+      "postalCode": "1424",
+      "addressCountry": "AR"
+    },
+    "openingHoursSpecification": [
+      { "@type": "OpeningHoursSpecification", "dayOfWeek": ["Monday","Tuesday","Wednesday","Thursday","Friday"], "opens": "08:00", "closes": "18:00" },
+      { "@type": "OpeningHoursSpecification", "dayOfWeek": "Saturday", "opens": "08:00", "closes": "13:00" }
+    ],
+    "priceRange": "$$",
+    "paymentAccepted": "Efectivo, transferencia, tarjeta"
+  }
+  </script>
+</head>
+<body>
+
+  <!-- ═══ NAVBAR ═══ -->
+  <header id="navbar">
+    <nav class="nav-container" aria-label="Navegación principal">
+      <a href="#inicio" class="nav-logo" aria-label="AutoTech Integral — inicio">
+        <img src="img/logos/Logo.png" alt="AutoTech Integral" class="logo-img" />
+      </a>
+
+      <ul class="nav-menu" id="nav-menu" role="menubar">
+        <li><a href="#inicio" role="menuitem">Inicio</a></li>
+        <li><a href="#servicios" role="menuitem">Servicios</a></li>
+        <li><a href="#por-que" role="menuitem">Por qué elegirnos</a></li>
+        <li><a href="#opiniones" role="menuitem">Opiniones</a></li>
+        <li><a href="#contacto" role="menuitem">Contacto</a></li>
+        <li class="nav-cta-item"><a href="#contacto" class="btn-cta-nav" role="menuitem">Pedir presupuesto</a></li>
+      </ul>
+
+      <button class="theme-toggle" id="theme-toggle" aria-label="Cambiar tema" title="Cambiar tema"></button>
+      <button class="hamburger" id="hamburger" aria-label="Abrir menú" aria-expanded="false" aria-controls="nav-menu">
+        <span></span><span></span><span></span>
+      </button>
+    </nav>
+  </header>
+
+  <main>
+
+    <!-- ═══ HERO ═══ -->
+    <section id="inicio" class="hero" aria-label="Presentación">
+      <div class="hero-bg" aria-hidden="true">
+        <div class="hero-photo"></div>
+        <div class="hero-overlay"></div>
+        <div class="hero-grid"></div>
+        <div class="hero-glow g1"></div>
+        <div class="hero-glow g2"></div>
+        <div class="hero-glow g3"></div>
+      </div>
+
+      <div class="container hero-inner">
+        <div class="hero-text">
+          <div class="hero-eyebrow" aria-label="Categoría">
+            <span class="eyebrow-dot"></span>
+            Taller mecánico integral · +15 años de experiencia
+          </div>
+          <h1>
+            Mecánica integral para que tu auto vuelva a <em>rendir como debe</em>
+          </h1>
+          <p class="hero-sub">
+            Diagnóstico preciso, atención personalizada y soluciones reales. Sin vueltas, sin sorpresas, con el respeto que vos y tu auto merecen.
+          </p>
+          <div class="hero-ctas">
+            <a href="https://wa.me/5491155550000?text=Hola%2C%20quiero%20consultar%20por%20un%20servicio%20mec%C3%A1nico%20para%20mi%20auto."
+               class="btn-wa" target="_blank" rel="noopener noreferrer">
+              <svg viewBox="0 0 24 24" width="20" height="20" fill="currentColor" aria-hidden="true"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347z"/><path d="M12 0C5.373 0 0 5.373 0 12c0 2.123.554 4.118 1.522 5.849L.073 23.927l6.266-1.443A11.944 11.944 0 0012 24c6.627 0 12-5.373 12-12S18.627 0 12 0zm0 22c-1.848 0-3.578-.477-5.083-1.314l-.365-.215-3.716.856.879-3.62-.237-.371A10 10 0 012 12C2 6.477 6.477 2 12 2s10 4.477 10 10-4.477 10-10 10z"/></svg>
+              Consultar por WhatsApp
+            </a>
+            <a href="#servicios" class="btn-outline">Ver servicios ↓</a>
+          </div>
+          <div class="hero-badges" aria-label="Garantías">
+            <span class="hbadge">✔ Diagnóstico incluido</span>
+            <span class="hbadge">✔ Presupuesto sin cargo</span>
+            <span class="hbadge">✔ Todas las marcas</span>
+            <span class="hbadge">✔ Atención inmediata</span>
+          </div>
+        </div>
+
+        <div class="hero-stats" aria-label="Estadísticas del taller">
+          <div class="stat-card">
+            <span class="stat-num" data-target="15">0</span><span class="stat-unit">+</span>
+            <span class="stat-label">Años de experiencia</span>
+          </div>
+          <div class="stat-card">
+            <span class="stat-num" data-target="3500">0</span><span class="stat-unit">+</span>
+            <span class="stat-label">Vehículos atendidos</span>
+          </div>
+          <div class="stat-card">
+            <span class="stat-num" data-target="98">0</span><span class="stat-unit">%</span>
+            <span class="stat-label">Clientes satisfechos</span>
+          </div>
+          <div class="stat-card">
+            <span class="stat-num" data-target="8">0</span>
+            <span class="stat-label">Servicios especializados</span>
+          </div>
+        </div>
+      </div>
+
+    </section>
+
+    <!-- ═══ FORMAS DE PAGO ═══ -->
+    <section class="section-pagos" aria-label="Formas de pago aceptadas">
+      <div class="container">
+        <p class="pagos-titulo">Formas de pago</p>
+        <div class="pagos-logos">
+
+          <!-- Efectivo — SVG generado -->
+          <div class="pago-item" title="Efectivo">
+            <svg class="pago-svg-card" viewBox="0 0 72 48" fill="none" aria-label="Efectivo">
+              <rect width="72" height="48" rx="6" fill="#1a3d1a"/>
+              <rect x="1" y="1" width="70" height="46" rx="5.5" stroke="#2d6e2d" stroke-width="1.2"/>
+              <rect x="6" y="6" width="16" height="10" rx="2" fill="#2d7a2d" opacity=".6"/>
+              <rect x="50" y="32" width="16" height="10" rx="2" fill="#2d7a2d" opacity=".6"/>
+              <circle cx="36" cy="24" r="10" stroke="#3a9a3a" stroke-width="1.5"/>
+              <text x="36" y="28.5" text-anchor="middle" font-family="Arial Black,sans-serif" font-weight="900" font-size="13" fill="#5ec45e">$</text>
+              <text x="36" y="44" text-anchor="middle" font-family="Arial,sans-serif" font-size="5.5" font-weight="700" letter-spacing="1.5" fill="#3a7a3a">EFECTIVO</text>
+            </svg>
+          </div>
+
+          <!-- Débito — SVG generado -->
+          <div class="pago-item" title="Tarjeta de débito">
+            <svg class="pago-svg-card" viewBox="0 0 72 48" fill="none" aria-label="Débito">
+              <rect width="72" height="48" rx="6" fill="#0f2557"/>
+              <rect x="1" y="1" width="70" height="46" rx="5.5" stroke="#1a4aaa" stroke-width="1.2"/>
+              <rect x="8" y="14" width="14" height="11" rx="2" fill="#d4a800"/>
+              <rect x="10" y="16" width="5" height="7" rx="1" fill="#a07800"/>
+              <rect x="15" y="18" width="7" height="3" rx=".5" fill="#c49a00"/>
+              <text x="8" y="40" font-family="Arial,sans-serif" font-size="5.5" font-weight="700" letter-spacing="1.5" fill="#6080cc">•••• ••••</text>
+              <text x="64" y="40" text-anchor="end" font-family="Arial,sans-serif" font-size="5.5" font-weight="700" letter-spacing="1.5" fill="#aabfff">DÉBITO</text>
+            </svg>
+          </div>
+
+          <!-- Visa -->
+          <div class="pago-item" title="Visa">
+            <img src="img/medios-de-pago/Visa.png" alt="Visa" class="pago-img" />
+          </div>
+
+          <!-- Mastercard -->
+          <div class="pago-item" title="Mastercard">
+            <img src="img/medios-de-pago/mastercard.png" alt="Mastercard" class="pago-img" />
+          </div>
+
+          <!-- American Express -->
+          <div class="pago-item" title="American Express">
+            <img src="img/medios-de-pago/american-express.png" alt="American Express" class="pago-img" />
+          </div>
+
+          <!-- MercadoPago -->
+          <div class="pago-item" title="MercadoPago">
+            <img src="img/medios-de-pago/mercadopago.png" alt="MercadoPago" class="pago-img" />
+          </div>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- ═══ MARCAS ═══ -->
+    <section class="section-marcas" aria-label="Marcas que atendemos">
+      <div class="marcas-header container">
+        <p>Trabajamos con todas las marcas</p>
+      </div>
+      <div class="marcas-track-outer" aria-hidden="true">
+        <div class="marcas-track" id="marcas-track">
+          <!-- generado por JS -->
+        </div>
+      </div>
+    </section>
+
+    <!-- ═══ SERVICIOS ═══ -->
+    <section id="servicios" class="section-servicios">
+      <div class="container">
+        <div class="section-head reveal">
+          <span class="section-eyebrow">Lo que hacemos</span>
+          <h2>Nuestros servicios</h2>
+          <p>Soluciones reales para cada problema mecánico. Atendemos desde un service de rutina hasta la reparación más compleja.</p>
+        </div>
+      </div>
+      <div class="sc-grid container" id="servicios-grid"></div>
+    </section>
+
+    <!-- ═══ POR QUÉ ELEGIRNOS ═══ -->
+    <section id="por-que" class="section-porque">
+      <div class="container">
+        <div class="section-head reveal">
+          <span class="section-eyebrow">Nuestra diferencia</span>
+          <h2>Por qué elegirnos</h2>
+          <p>Transparencia y profesionalismo en cada trabajo. Así es como lo hacemos desde el primer día.</p>
+        </div>
+        <div class="porque-grid" id="porque-grid"></div>
+      </div>
+    </section>
+
+    <!-- ═══ TESTIMONIOS ═══ -->
+    <section id="opiniones" class="section-testimonios">
+      <div class="container">
+        <div class="section-head reveal">
+          <span class="section-eyebrow">Opiniones reales</span>
+          <h2>Lo que dicen nuestros clientes</h2>
+          <div class="rating-strip">
+            <div class="rating-stars" aria-label="4.9 de 5 estrellas">★★★★★</div>
+            <strong>4.9 / 5</strong>
+            <span>· más de 200 reseñas verificadas</span>
+          </div>
+        </div>
+        <div class="testimonios-grid" id="testimonios-grid"></div>
+      </div>
+    </section>
+
+    <!-- ═══ CONTACTO ═══ -->
+    <section id="contacto" class="section-contacto">
+      <div class="container">
+        <div class="section-head reveal">
+          <span class="section-eyebrow">Hablemos</span>
+          <h2>Consultá sin compromiso</h2>
+          <p>Completá el formulario o escribinos directo por WhatsApp. Te respondemos en menos de 2 horas.</p>
+        </div>
+        <div class="contacto-inner">
+
+          <div class="contacto-info reveal">
+            <h3>Datos del taller</h3>
+            <ul class="info-list">
+              <li>
+                <span class="info-ic" aria-hidden="true">📍</span>
+                <div><strong>Dirección</strong><span>Av. Rivadavia 4520, CABA</span></div>
+              </li>
+              <li>
+                <span class="info-ic" aria-hidden="true">📞</span>
+                <div><strong>Teléfono</strong><a href="tel:01155550000">011 5555-0000</a></div>
+              </li>
+              <li>
+                <span class="info-ic" aria-hidden="true">💬</span>
+                <div><strong>WhatsApp</strong><a href="https://wa.me/5491155550000?text=Hola%2C%20quiero%20consultar%20por%20un%20servicio%20mec%C3%A1nico%20para%20mi%20auto." target="_blank" rel="noopener">+54 9 11 5555-0000</a></div>
+              </li>
+              <li>
+                <span class="info-ic" aria-hidden="true">✉️</span>
+                <div><strong>Email</strong><a href="mailto:info@autotechintegral.com.ar">info@autotechintegral.com.ar</a></div>
+              </li>
+              <li>
+                <span class="info-ic" aria-hidden="true">🕐</span>
+                <div><strong>Horario</strong><span>Lun–Vie: 8:00–18:00 · Sáb: 8:00–13:00</span></div>
+              </li>
+            </ul>
+            <a href="https://wa.me/5491155550000?text=Hola%2C%20quiero%20consultar%20por%20un%20servicio%20mec%C3%A1nico%20para%20mi%20auto."
+               class="btn-wa" target="_blank" rel="noopener noreferrer">
+              <svg viewBox="0 0 24 24" width="20" height="20" fill="currentColor" aria-hidden="true"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347z"/><path d="M12 0C5.373 0 0 5.373 0 12c0 2.123.554 4.118 1.522 5.849L.073 23.927l6.266-1.443A11.944 11.944 0 0012 24c6.627 0 12-5.373 12-12S18.627 0 12 0zm0 22c-1.848 0-3.578-.477-5.083-1.314l-.365-.215-3.716.856.879-3.62-.237-.371A10 10 0 012 12C2 6.477 6.477 2 12 2s10 4.477 10 10-4.477 10-10 10z"/></svg>
+              Escribir por WhatsApp
+            </a>
+          </div>
+
+          <div class="contacto-form-wrap reveal">
+            <!--
+              INTEGRACIÓN CON BACKEND:
+              · Formspree: agregar action="https://formspree.io/f/TU_ID" y method="POST" al <form>
+              · EmailJS:   llamar emailjs.send('SERVICE_ID','TEMPLATE_ID', datos) en el submit handler
+              · Propio:    reemplazar el setTimeout por fetch('/api/contacto', { method:'POST', body: JSON.stringify(datos) })
+            -->
+            <form id="contacto-form" novalidate>
+              <div class="form-group">
+                <label for="nombre">Nombre completo *</label>
+                <input type="text" id="nombre" name="nombre" placeholder="Juan García" autocomplete="name" />
+                <span class="ferror" id="error-nombre" role="alert"></span>
+              </div>
+              <div class="form-row">
+                <div class="form-group">
+                  <label for="telefono">Teléfono *</label>
+                  <input type="tel" id="telefono" name="telefono" placeholder="011 5555-0000" autocomplete="tel" />
+                  <span class="ferror" id="error-telefono" role="alert"></span>
+                </div>
+                <div class="form-group">
+                  <label for="email">Email</label>
+                  <input type="email" id="email" name="email" placeholder="juan@email.com" autocomplete="email" />
+                  <span class="ferror" id="error-email" role="alert"></span>
+                </div>
+              </div>
+              <div class="form-group">
+                <label for="vehiculo">Vehículo (marca y modelo)</label>
+                <input type="text" id="vehiculo" name="vehiculo" placeholder="Ej: Volkswagen Gol 2018" />
+              </div>
+              <div class="form-group">
+                <label for="consulta">¿Qué le pasa al auto? *</label>
+                <textarea id="consulta" name="consulta" placeholder="Describí brevemente el problema o el servicio que necesitás..."></textarea>
+                <span class="ferror" id="error-consulta" role="alert"></span>
+              </div>
+              <button type="submit" class="btn-submit">Enviar consulta</button>
+              <div class="form-ok" id="form-ok" role="status" aria-live="polite">
+                ✔ ¡Consulta enviada! Te respondemos en menos de 2 horas.
+              </div>
+            </form>
+          </div>
+
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- ═══ FOOTER ═══ -->
+  <footer id="footer">
+    <div class="container footer-top">
+      <div class="footer-brand">
+        <div class="footer-logo">
+          <img src="img/logos/Logo.png" alt="AutoTech Integral" class="footer-logo-img" />
+        </div>
+        <p>Taller mecánico integral en Buenos Aires. Más de 15 años cuidando los autos de nuestros clientes con honestidad y profesionalismo.</p>
+        <div class="footer-socials">
+          <a href="https://wa.me/5491155550000?text=Hola%2C%20quiero%20consultar%20por%20un%20servicio%20mec%C3%A1nico%20para%20mi%20auto."
+             class="fsocial fsocial-wa" target="_blank" rel="noopener" aria-label="WhatsApp">
+            <svg viewBox="0 0 24 24" width="18" height="18" fill="currentColor"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347z"/><path d="M12 0C5.373 0 0 5.373 0 12c0 2.123.554 4.118 1.522 5.849L.073 23.927l6.266-1.443A11.944 11.944 0 0012 24c6.627 0 12-5.373 12-12S18.627 0 12 0zm0 22c-1.848 0-3.578-.477-5.083-1.314l-.365-.215-3.716.856.879-3.62-.237-.371A10 10 0 012 12C2 6.477 6.477 2 12 2s10 4.477 10 10-4.477 10-10 10z"/></svg>
+          </a>
+          <a href="https://instagram.com/autotechintegral" class="fsocial fsocial-ig" target="_blank" rel="noopener" aria-label="Instagram">
+            <svg viewBox="0 0 24 24" width="18" height="18" fill="currentColor"><path d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069zm0-2.163c-3.259 0-3.667.014-4.947.072-4.358.2-6.78 2.618-6.98 6.98-.059 1.281-.073 1.689-.073 4.948 0 3.259.014 3.668.072 4.948.2 4.358 2.618 6.78 6.98 6.98 1.281.058 1.689.072 4.948.072 3.259 0 3.668-.014 4.948-.072 4.354-.2 6.782-2.618 6.979-6.98.059-1.28.073-1.689.073-4.948 0-3.259-.014-3.667-.072-4.947-.196-4.354-2.617-6.78-6.979-6.98-1.281-.059-1.69-.073-4.949-.073zm0 5.838c-3.403 0-6.162 2.759-6.162 6.162s2.759 6.163 6.162 6.163 6.162-2.759 6.162-6.163c0-3.403-2.759-6.162-6.162-6.162zm0 10.162c-2.209 0-4-1.79-4-4 0-2.209 1.791-4 4-4s4 1.791 4 4c0 2.21-1.791 4-4 4zm6.406-11.845c-.796 0-1.441.645-1.441 1.44s.645 1.44 1.441 1.44c.795 0 1.439-.645 1.439-1.44s-.644-1.44-1.439-1.44z"/></svg>
+          </a>
+        </div>
+      </div>
+      <div class="footer-col">
+        <h4>Navegación</h4>
+        <ul>
+          <li><a href="#inicio">Inicio</a></li>
+          <li><a href="#servicios">Servicios</a></li>
+          <li><a href="#por-que">Por qué elegirnos</a></li>
+          <li><a href="#opiniones">Opiniones</a></li>
+          <li><a href="#contacto">Contacto</a></li>
+        </ul>
+      </div>
+      <div class="footer-col">
+        <h4>Servicios</h4>
+        <ul>
+          <li><a href="#servicios">Mecánica integral</a></li>
+          <li><a href="#servicios">Service programado</a></li>
+          <li><a href="#servicios">Diagnóstico computarizado</a></li>
+          <li><a href="#servicios">Frenos y suspensión</a></li>
+          <li><a href="#servicios">Cajas automáticas</a></li>
+          <li><a href="#servicios">Inyección electrónica</a></li>
+          <li><a href="#servicios">Electricidad del automóvil</a></li>
+          <li><a href="#servicios">Cambio de aceite</a></li>
+        </ul>
+      </div>
+      <div class="footer-col">
+        <h4>Contacto</h4>
+        <ul class="footer-contact">
+          <li><span aria-hidden="true">📍</span> Av. Rivadavia 4520, CABA</li>
+          <li><span aria-hidden="true">📞</span> <a href="tel:01155550000">011 5555-0000</a></li>
+          <li><span aria-hidden="true">💬</span> <a href="https://wa.me/5491155550000" target="_blank" rel="noopener">WhatsApp</a></li>
+          <li><span aria-hidden="true">✉️</span> <a href="mailto:info@autotechintegral.com.ar">info@autotechintegral.com.ar</a></li>
+          <li><span aria-hidden="true">🕐</span> Lun–Vie 8–18 · Sáb 8–13</li>
+        </ul>
+        <a href="#contacto" class="footer-cta">Pedir presupuesto →</a>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <div class="container footer-bottom-inner">
+        <p>© 2025 AutoTech Integral. Todos los derechos reservados.</p>
+        <p class="footer-tagline">Taller mecánico integral · Buenos Aires, Argentina</p>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Botón WhatsApp flotante -->
+  <a href="https://wa.me/5491155550000?text=Hola%2C%20quiero%20consultar%20por%20un%20servicio%20mec%C3%A1nico%20para%20mi%20auto."
+     class="float-btn float-wa" target="_blank" rel="noopener noreferrer" aria-label="Contactar por WhatsApp">
+    <svg viewBox="0 0 24 24" width="26" height="26" fill="currentColor" aria-hidden="true"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347z"/><path d="M12 0C5.373 0 0 5.373 0 12c0 2.123.554 4.118 1.522 5.849L.073 23.927l6.266-1.443A11.944 11.944 0 0012 24c6.627 0 12-5.373 12-12S18.627 0 12 0zm0 22c-1.848 0-3.578-.477-5.083-1.314l-.365-.215-3.716.856.879-3.62-.237-.371A10 10 0 012 12C2 6.477 6.477 2 12 2s10 4.477 10 10-4.477 10-10 10z"/></svg>
+  </a>
+
+  <!-- Botón Instagram flotante -->
+  <a href="https://instagram.com/autotechintegral"
+     class="float-btn float-ig" target="_blank" rel="noopener noreferrer" aria-label="Seguir en Instagram">
+    <svg viewBox="0 0 24 24" width="22" height="22" fill="currentColor" aria-hidden="true"><path d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069zm0-2.163c-3.259 0-3.667.014-4.947.072-4.358.2-6.78 2.618-6.98 6.98-.059 1.281-.073 1.689-.073 4.948 0 3.259.014 3.668.072 4.948.2 4.358 2.618 6.78 6.98 6.98 1.281.058 1.689.072 4.948.072 3.259 0 3.668-.014 4.948-.072 4.354-.2 6.782-2.618 6.979-6.98.059-1.28.073-1.689.073-4.948 0-3.259-.014-3.667-.072-4.947-.196-4.354-2.617-6.78-6.979-6.98-1.281-.059-1.69-.073-4.949-.073zm0 5.838c-3.403 0-6.162 2.759-6.162 6.162s2.759 6.163 6.162 6.163 6.162-2.759 6.162-6.163c0-3.403-2.759-6.162-6.162-6.162zm0 10.162c-2.209 0-4-1.79-4-4 0-2.209 1.791-4 4-4s4 1.791 4 4c0 2.21-1.791 4-4 4zm6.406-11.845c-.796 0-1.441.645-1.441 1.44s.645 1.44 1.441 1.44c.795 0 1.439-.645 1.439-1.44s-.644-1.44-1.439-1.44z"/></svg>
+  </a>
+
+  <script src="script.js"></script>
+</body>
+</html>
