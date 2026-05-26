@@ -216,6 +216,16 @@ function renderTestimonios() {
   }).join('');
 }
 
+// ── Marcas: color al entrar en el viewport ────────────
+function initMarcasReveal() {
+  const section = document.querySelector('.section-marcas');
+  if (!section) return;
+  const io = new IntersectionObserver(entries => {
+    entries.forEach(e => section.classList.toggle('en-plano', e.isIntersecting));
+  }, { threshold: 0.15 });
+  io.observe(section);
+}
+
 // ── Contador animado ──────────────────────────────────
 function animateCounters() {
   const nums = document.querySelectorAll('.stat-num[data-target]');
@@ -380,6 +390,7 @@ document.addEventListener('DOMContentLoaded', () => {
   initHamburger();
   initNavbarScroll();
   initReveal();
+  initMarcasReveal();
   initSmoothScroll();
   initForm();
   animateCounters();

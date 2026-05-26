@@ -70,14 +70,15 @@ h3 { font-size: 1rem; font-weight: 700; }
 .btn-outline {
   display: inline-flex; align-items: center; gap: 8px;
   padding: 15px 28px;
-  background: transparent;
-  color: var(--text);
-  border: 1.5px solid var(--border2);
+  background: var(--btn);
+  color: #fff;
+  border: 1.5px solid transparent;
   border-radius: var(--radius);
-  font-weight: 600; font-size: 0.95rem;
-  transition: background var(--trans), border-color var(--trans), transform var(--trans), color var(--trans);
+  font-weight: 700; font-size: 0.95rem;
+  box-shadow: 0 4px 24px rgba(211,13,13,.3);
+  transition: background var(--trans), transform var(--trans), box-shadow var(--trans);
 }
-.btn-outline:hover { background: var(--btn); border-color: transparent; transform: translateY(-2px); color: #fff; }
+.btn-outline:hover { background: #b82410; transform: translateY(-2px); box-shadow: 0 8px 32px rgba(211,13,13,.5); }
 
 /* ── Secciones ─────────────────────────────────────── */
 section { padding: 100px 0; }
@@ -296,17 +297,20 @@ section { padding: 100px 0; }
 
 .marca-item {
   display: flex; flex-direction: column; align-items: center; gap: 7px;
-  flex-shrink: 0; opacity: .45;
-  transition: opacity .35s ease;
+  flex-shrink: 0; opacity: .4;
+  transition: opacity .7s ease;
 }
-.marca-item:hover { opacity: 1; }
 
 .marca-img {
   display: block; height: 44px; width: auto; max-width: 120px; object-fit: contain;
   filter: grayscale(1) brightness(2.2);
-  transition: filter .35s ease;
+  transition: filter .7s ease, opacity .7s ease;
 }
-.marca-item:hover .marca-img { filter: grayscale(0) brightness(1); }
+
+/* ── Toma color cuando la sección entra en el viewport ── */
+.section-marcas.en-plano .marca-item { opacity: 1; }
+.section-marcas.en-plano .marca-img  { filter: grayscale(0) brightness(1); }
+
 .marca-name { font-size: .65rem; font-weight: 700; letter-spacing: 1.5px; text-transform: uppercase; }
 
 /* ══════════════════════════════════════════════════════
@@ -703,9 +707,9 @@ section { padding: 100px 0; }
 [data-theme="light"] .marcas-track-outer::before { background: linear-gradient(to right, var(--bg2), transparent); }
 [data-theme="light"] .marcas-track-outer::after  { background: linear-gradient(to left,  var(--bg2), transparent); }
 [data-theme="light"] .marca-item { color: var(--muted); }
-[data-theme="light"] .marca-item:hover { color: var(--text); }
 [data-theme="light"] .marca-img { filter: grayscale(1) brightness(0.4); }
-[data-theme="light"] .marca-item:hover .marca-img { filter: grayscale(0) brightness(1); }
+[data-theme="light"] .section-marcas.en-plano .marca-item { color: var(--text); }
+[data-theme="light"] .section-marcas.en-plano .marca-img  { filter: grayscale(0) brightness(1); }
 
 [data-theme="light"] .section-pagos { background: var(--surface); border-color: var(--border2); }
 [data-theme="light"] .pago-chip { background: var(--bg2); border-color: var(--border2); color: var(--muted2); }
@@ -738,6 +742,8 @@ section { padding: 100px 0; }
 [data-theme="light"] .footer-col h4 { color: var(--text); }
 [data-theme="light"] .footer-col a { color: var(--muted2); }
 [data-theme="light"] .footer-col a:hover { color: var(--red); }
+[data-theme="light"] .footer-col a.footer-cta,
+[data-theme="light"] .footer-col a.footer-cta:hover { color: #fff; }
 [data-theme="light"] .footer-contact li { color: var(--muted2); }
 
 [data-theme="light"] .nav-menu.open { background: rgba(244,245,247,.97); }
